@@ -13,6 +13,7 @@
   <remove-project name="LineageOS/proprietary_vendor_xiaomi_vayu" optional="true" />
   <remove-project name="LineageOS/proprietary_vendor_xiaomi_sm8150-common" optional="true" />
   <remove-project name="LineageOS/android_kernel_xiaomi_sm8150" optional="true" />
+  <remove-project name="LineageOS/android_hardware_lineage_compat" path="hardware/lineage/compat" />
   <remove-project name="LineageOS/android_hardware_xiaomi" optional="true" path="hardware/xiaomi" />
 
   <remove-project name="LineageOS/android_hardware_qcom_audio" path="hardware/qcom-caf/sm8350/audio" />
@@ -48,6 +49,12 @@
            path="kernel/xiaomi/sm8150"
            remote="DUCKS-QCM-54"
            revision="MI_SM8150_5.4" />
+
+  <!-- LineageOS compatibility shims -->
+  <project name="DUCKS-QCM-5-4/android_hardware_lineage_compat"
+           path="hardware/lineage/compat"
+           remote="DUCKS-QCM-54"
+           revision="lineage-24.0" />
 
   <!-- Upstream -->
   <project name="LineageOS/android_hardware_xiaomi"
